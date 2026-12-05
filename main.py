@@ -22,7 +22,7 @@ Some nights I open it to check
 if it has learned to forgive me yet.
 It hasn't. It never will.
 It only waits, patient as rain,
-for a courage I keep promising tomorrow.
+for a courage I keep saving for tomorrow.
 """
 
 
